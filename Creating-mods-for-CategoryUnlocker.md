@@ -70,7 +70,7 @@ Say you're making a maid, and want to give her cat ears and a nice hat. The regu
 So let's take a look at how one would turn a hat that is technically ears, into proper ears. In this examples I'll simply show how did that with **acchat004.** 
 It's menu file looks like this:
 
-![](https://image.ibb.co/dsTBTx/acchat004.png)
+![](https://image.ibb.co/eBYbdx/acchat004.png)
 
 Entries marked as 1,2,3, 4 are necessary to change. 5 and 6 are optional.
 1 is the category in which menu file appears, so it needs to be changed to **ears**
@@ -81,33 +81,33 @@ Entries marked as 1,2,3, 4 are necessary to change. 5 and 6 are optional.
 6 is a special condition for cat ears, which adds extra dialog when interacting with maid. I'm not sure that this one is relevant, as i don't care for this stuff and not tested how game treats this things, so I'd say either leave as is or delete it, as changing it will most likely make it useless. 
 
 So in the end your menu file should look kinda like this:
-![](https://image.ibb.co/mCW1vc/ears_acchat004.png)
+![](https://image.ibb.co/bOeorH/ears_acchat004.png)
 
 Save the file, rename it to something unique and check your game:
-![](https://image.ibb.co/bYGvMH/demo.png)
+![](https://image.ibb.co/cYsmdx/demo.png)
 
 This process applies for any other menu with the model, except when porting items to General categories, you have two model slots to deal with.
 
 # Creating eye2 menus
 
 The process is the same as with regular eye mods: you have your folder category and the menus which actually load the texture, so instead of menu in category **folder_eye** you create a menu in category **folder_eye2**, and for **color_set** you set **eye2** instead of *eye*. For *eye* menu you simply create an *eye2* menu.
-![](https://image.ibb.co/eACo8x/i_001_folder_eye2.png)
-![](https://image.ibb.co/kJd6vc/i_001_blue_eye2.png)
+![](https://image.ibb.co/ejXDQc/i_001_folder_eye2.png)
+![](https://image.ibb.co/cfJWBH/i_001_blue_eye2.png)
 
 Special thin about eye2 del menus is that they are blanks, and only cancel the effect of eye2 menu when the maid is reloaded, i.e. on scene or body change.
 
 # Additional tattoos and Makeup 
 CategoryUnlocker also brings two more more slots designated for body tattoos and 2 Makeup slots that, like lip or hokuro categories, are designated for facial overlays.
 For makeup1 and makeup2 the process is the same as with creating lip or hokuro mod, expect the category is makeup1 or makeup2. As for the layers, the makeup1 is intended to use layer 3, and makeup2 is for layer 4, as such the included del menus can only remove textures from those layers:
-![](https://image.ibb.co/iqDQMH/i_makeup1_del.png)
-![](https://image.ibb.co/kPmO8x/i_makeup2_del.png)
+![](https://image.ibb.co/ee89yx/i_makeup1_del.png)
+![](https://image.ibb.co/jq5YQc/i_makeup2_del.png)
 
 Same deal with Tattoo2 (acctatoo2) and Tatto3 (acctatoo3), with layer 4 and 5 respectively:
-![](https://image.ibb.co/jXPXJx/i_acctatoo2_del.png)
-![](https://image.ibb.co/b4vHkc/i_acctatoo3_del.png)
+![](https://image.ibb.co/hyDbdx/i_acctatoo2_del.png)
+![](https://image.ibb.co/jRaBBH/i_acctatoo3_del.png)
 
 # Making a SkinToon mod
 CategoryUnlocker adds a special category designed for changing toon textures of body and face. Primarily useful if you want to run different toons for different maids, without sacrificing any category that matters. The del menu in this category does nothing in order to keep compatibility with toon mods that are bundled with a skin or nipple menu.
 An example of toon mod for SkinToon catagory can be found in folder b_toon that is included in the release:
-![](https://image.ibb.co/d24rdx/toonsample.png)
+![](https://image.ibb.co/nPviQc/toonsample.png)
 
