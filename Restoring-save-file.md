@@ -1,0 +1,11 @@
+Due to how the game was coded, the game cannot load a save file if MPN enum in Assembly-CSharp.dll doesn't have all the entries that are written in save file, and is going to treat it as invalid. As such, the base game can't load the save files created with CategoryUnlocker installed. Which is not an issue while the patcher is working properly, but becomes an issue when game update breaks it (1.56 :( ), or one wishes to uninstall. Luckily, there is a CM3D2 save editor that allows to restore the save file if it's required.
+
+[CM3D2 save editor](https://mainvirtualizer.github.io/CM3D2Editor/)
+
+The editor is a simple web page with 3 buttons: Load, Load JSON and Settings
+![](https://image.ibb.co/jqqBBH/save_editor.png)
+
+What you wan't is to press **Load** and select save file that you want to restore. It may give you prompt and say that the file version is unsupported, but it's only relevant for editing save file trough the editor, so ignore that. Then save the file as JSON onto your PC, and open it with any text editor. I prefer Notepad++. 
+![](https://image.ibb.co/cp6F5c/Save_edit1.png)
+
+Now, for each code block that contains **seieki_ashi** you want to delete references to all MPN's that are below it.
